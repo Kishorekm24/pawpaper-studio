@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pawpaper Studio | Happy Cats, Happy Homes</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#fffaf6;
+ color:#51433e;
+}
+header{
+ padding:22px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:#fff;
+}
+.logo{font-size:22px;font-weight:bold;color:#a66f79}
+nav a{margin-left:15px;color:#66534e;text-decoration:none;font-size:14px}
+.hero{
+ text-align:center;
+ padding:75px 20px;
+ background:#f8e8e5;
+}
+.hero h1{font-size:38px;color:#895c66}
+.hero p{line-height:1.7;max-width:500px;margin:15px auto}
+.btn{
+ display:inline-block;
+ padding:13px 24px;
+ background:#a66f79;
+ color:white;
+ border-radius:25px;
+ text-decoration:none;
+ margin-top:15px;
+}
+section{padding:55px 8%;text-align:center}
+h2{color:#986873}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+ gap:20px;
+ margin-top:30px;
+}
+.card{
+ background:white;
+ padding:25px;
+ border-radius:18px;
+ box-shadow:0 3px 15px #0000000b;
+}
+.emoji{font-size:42px}
+.card h3{color:#986873}
+footer{
+ background:#f5e5e1;
+ text-align:center;
+ padding:25px;
+ font-size:13px;
+}
+@media(max-width:500px){
+ header{flex-direction:column;gap:12px}
+ nav a{margin:0 7px}
+ .hero h1{font-size:30px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🐾 Pawpaper Studio</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#planner">Planners</a>
+<a href="#tips">Cat Tips</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>A Little Love for Every Paw 🐱</h1>
+<p>
+Beautiful printable planners and simple cat care
+ideas to make every cat's life happier.
+</p>
+<a class="btn" href="#planner">Explore Our Planners</a>
+</section>
+
+<section id="planner">
+<h2>Our Cute Planner Collection</h2>
+<p>Make caring for your furry friend easier.</p>
+
+<div class="cards">
+<div class="card">
+<div class="emoji">🐈</div>
+<h3>Cat Care Planner</h3>
+<p>Organize feeding, grooming and daily routines.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🐾</div>
+<h3>Pet Health Tracker</h3>
+<p>Keep track of important pet care records.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🎀</div>
+<h3>Kitten Journal</h3>
+<p>Save special memories of your little kitten.</p>
+</div>
+</div>
+</section>
+
+<section id="tips">
+<h2>Little Tips for Cat Parents</h2>
+<div class="cards">
+<div class="card">
+<div class="emoji">🥣</div>
+<h3>Healthy Feeding</h3>
+<p>Keep fresh water available and follow a suitable feeding routine.</p>
+</div>
+<div class="card">
+<div class="emoji">🧸</div>
+<h3>Play Every Day</h3>
+<p>Give your cat time for play, exercise and attention.</p>
+</div>
+<div class="card">
+<div class="emoji">❤️</div>
+<h3>Lots of Love</h3>
+<p>Create a safe, comfortable and loving home.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Pawpaper Studio</p>
+<p>Made with love for every little paw 🐾</p>
+</footer>
+
+</body>
+</html>
